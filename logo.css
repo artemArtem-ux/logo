@@ -1,0 +1,158 @@
+body {
+    
+    background:linear-gradient(rgba(0, 0, 0, 0.622),rgba(0, 0, 0, 0.537)),url(https://images.pexels.com/photos/28120762/pexels-photo-28120762/free-photo-of-a-white-and-gray-background-with-a-white-and-gray-brush.jpeg?h=1000&w=1500&fit=crop);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.first {
+    
+    color: rgb(87, 14, 222);
+    font-size: 18pt;
+
+}
+
+.first span {
+    color: white;
+    font-size: 20pt;
+}
+
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+header div {
+    background-color: rgb(37, 36, 36);
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+}
+header {
+    display: flex;
+    justify-content: space-around;
+}
+header div p span {
+    color: rgb(50, 213, 121);
+    font-size: 15pt;
+}
+
+header div p {
+    color: grey;
+}
+
+.fristMain {
+color: cyan;
+margin-top: 0px;
+text-align:center;
+}
+
+.color {
+    font-size: 25pt;
+    text-align: center;
+    color: white;
+    font-weight: bold;
+    
+}
+
+.tutorial {
+    color: darkgrey;
+    font-size: 10pt;
+    text-align: center;
+}
+
+.info  {
+    display: flex;
+    align-content: center;
+gap: 100px;
+
+
+
+
+
+justify-content: center;
+
+
+
+
+
+
+align-items: center;
+}
+
+
+.score {
+    background-color: rgba(255, 255, 255, 0.11);
+    border-radius: 20px;
+    color: rgb(245, 247, 245);
+    font-size: 15pt;
+    padding: 10px 30px;
+    text-align: center;
+    
+}
+
+#score {
+    color: cyan;
+
+}
+
+#lives {
+    color: cyan;
+}
+
+#streak {
+    color: cyan;
+}
+
+.game {
+    width: 400px;
+    height: 300px;
+    background-color: #636363;
+    margin: 0 auto;
+    border-radius: 15%;
+}
+
+.LANE {
+    width: 90%;
+    height: 10px;
+    background-color: rgb(169, 169, 170);
+    border-radius: 10px;
+    margin: 5px auto;
+}
+
+.jdf {
+    text-align: center;
+    color: rgb(169, 169, 170);
+    font-size: 10pt;
+}
+
+.notcoool {
+    display: flex;
+    justify-content: space-evenly;
+    text-align: center;
+}
+
+.notcoool div {
+    background-color: rgba(255, 255, 255, 0.051);
+    width: 100px;
+    height: 50px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.notcoool div p  {
+    color: white;
+}
+
+.game img {
+    width: 100%;
+
+    height: 100%;
+}
+
+.LANE div {
+    background-color: cyan;
+    height: 100%;
+    width: 0%;
+    border-radius: 10px;
+}
