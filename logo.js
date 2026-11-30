@@ -145,7 +145,7 @@ finderSTREAK.innerHTML=time
 if(time<=0){
   startFalse=true
 }
-if(live==0){
+if(live<0){
   startFalse=true
 }
 }
